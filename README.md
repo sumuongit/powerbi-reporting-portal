@@ -112,7 +112,7 @@ Clone the repository:
 ```bash
 git clone https://github.com/sumuongit/powerbi-reporting-portal.git
 
-cd nodejs-reportweb
+cd powerbi-reporting-portal
 ```
 
 Install dependencies:
