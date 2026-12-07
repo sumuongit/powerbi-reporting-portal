@@ -110,7 +110,7 @@ Protected endpoints require a valid JWT in the Authorization header.
 Clone the repository:
 
 ```bash
-git clone https://github.com/sumuongit/nodejs-reportweb.git
+git clone https://github.com/sumuongit/powerbi-reporting-portal.git
 
 cd nodejs-reportweb
 ```
